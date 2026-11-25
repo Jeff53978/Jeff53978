@@ -1,10 +1,7 @@
-# Account moved to selfhosted git, check for up-to-date projects [new page](https://git.snikker.net/Jeff53978)
-
-
 ## About Me
 
 - 📫 Visit my portfolio: [jreij.info](https://jreij.info)
-- 🚀 Check out PepperAI: [PepperAI](https://pepperai.xyz)
+- 🚀 Check out ESP Crypt: [espcrypt](https://espcrypt.org)
 
 ## Technologies I Work With
 
