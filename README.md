@@ -1,7 +1,7 @@
 ## About Me
 
 - 📫 Visit my portfolio: [jreij.info](https://jreij.info)
-- 🚀 Check out ESP Crypt: [espcrypt](https://espcrypt.org)
+- 🚀 Check out espcrypt: [espcrypt](https://espcrypt.org)
 
 ## Technologies I Work With
 
